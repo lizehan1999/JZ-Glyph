@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.py[cod]
+*.pdf
+.env
+outputs/
+output_*/
+data/Synthetic-JZ/
+legality/artifacts/*.pt
+legality/data/*.json
+paper_extracted.txt
